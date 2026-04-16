@@ -1,0 +1,7 @@
+body{font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#f7fbff,#fff);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.wrap{width:100%;max-width:560px;background:#fff;border-radius:12px;padding:18px;box-shadow:0 8px 24px rgba(0,0,0,0.06);text-align:center}
+.grid{display:grid;grid-template-columns:repeat(4,72px);gap:10px;justify-content:center;margin:14px auto;background:#eee;padding:10px;border-radius:10px}
+.cell{width:72px;height:72px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;background:#f3f3f3}
+.controls{display:flex;justify-content:space-between;align-items:center;padding:6px 0}
+.score{font-weight:700}
+.hint{font-size:13px;color:#666}

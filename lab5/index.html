@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 5: 照相亭</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐸 照相亭 Photo Booth</h1>
+            <a href="../index.html" class="back-link">回首頁</a>
+        </header>
+
+        <main>
+            <div class="camera-section">
+                <div class="video-container">
+                    <video class="player" autoplay playsinline muted></video>
+                    <canvas class="photo-canvas"></canvas>
+                    <div id="countdown" style="position: absolute; font-size: 8rem; color: white; text-shadow: 0 0 20px rgba(0,0,0,0.5); font-weight: bold; pointer-events: none; display: none; z-index: 10;">3</div>
+                    <div id="flash" style="position: absolute; inset: 0; background: white; opacity: 0; pointer-events: none; z-index: 11;"></div>
+                </div>
+                
+                <div class="controls">
+                    <div class="camera-switch" style="width: 100%; margin-bottom: 10px; display: flex; align-items: center; gap: 10px;">
+                        <label for="camera-select" style="font-weight: bold; white-space: nowrap;">切換鏡頭：</label>
+                        <select id="camera-select" style="padding: 10px; border-radius: 8px; border: 1px solid #ccc; flex: 1; min-width: 150px;">
+                            <option value="">（請先啟動相機）</option>
+                        </select>
+                    </div>
+                    <div style="display: flex; gap: 10px; width: 100%; justify-content: center; flex-wrap: wrap;">
+                        <button class="cam-btn" style="background:#3b82f6;color:white;border:none;padding:12px 20px;border-radius:50px;font-weight:bold;cursor:pointer;flex: 1; min-width: 140px;">🎥 啟動/切換相機</button>
+                        <button class="capture-btn" style="flex: 1; min-width: 140px;">📸 三連拍</button>
+                        <button class="download-btn" style="background:#8b5cf6;color:white;border:none;padding:12px 20px;border-radius:50px;font-weight:bold;cursor:pointer;flex: 1; min-width: 140px; display: none;">📥 下載組合圖</button>
+                    </div>
+                    <div id="status-text" style="color:#666;margin-top:10px;font-weight:bold;text-align:center;width:100%;"></div>
+                    <div class="filters" style="margin-top:15px;width:100%;">
+                        <label>
+                            <input type="radio" name="filter" value="none" checked> 正常
+                        </label>
+                        <label>
+                            <input type="radio" name="filter" value="grayscale(100%)"> 黑白
+                        </label>
+                        <label>
+                            <input type="radio" name="filter" value="sepia(100%)"> 復古
+                        </label>
+                        <label>
+                            <input type="radio" name="filter" value="invert(100%)"> 負片
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-section">
+                <h2>照片牆</h2>
+                <div class="strip"></div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

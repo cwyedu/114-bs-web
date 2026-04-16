@@ -1,0 +1,7 @@
+body{font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#f8fff7,#fff);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.wrap{width:100%;max-width:640px;background:#fff;border-radius:12px;padding:20px;box-shadow:0 8px 20px rgba(0,0,0,0.06);text-align:center}
+h1{font-family:'Baloo 2',sans-serif;margin:6px 0}
+.row{display:flex;gap:8px;justify-content:center;margin-top:12px}
+input[type=date]{padding:8px;border-radius:8px;border:1px solid #eee}
+button{background:#ffd166;border:none;padding:10px 14px;border-radius:8px;cursor:pointer;font-weight:700}
+.out{margin-top:16px;font-size:18px;color:#333}
